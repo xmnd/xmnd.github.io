@@ -12,13 +12,52 @@
   <h1>Iris Muskeln</h1>
   <canvas id="irisCanvas"></canvas>
 
-  <div class="slider-container">
-    <label for="sphincterRange">Iris-Ringmuskel</label>
-    <input type="range" id="sphincterRange" min="0" max="1" step="0.01" value="0.5">
+<div class="slider-container">
 
-    <label for="dilatorRange">Iris-Radialmuskel</label>
-    <input type="range" id="dilatorRange" min="0" max="1" step="0.01" value="0.5">
+  <!-- Sphincter -->
+  <div class="slider-group">
+    <label for="sphincterRange">Iris-Ringmuskel</label>
+    <div class="slider-wrapper">
+      <span class="slider-label">entspannt</span>
+      <input
+        type="range"
+        id="sphincterRange"
+        min="0"
+        max="1"
+        step="0.01"
+        value="0.5"
+      />
+      <span class="slider-label">angespannt</span>
+    </div>
   </div>
+
+  <!-- Dilator -->
+  <div class="slider-group">
+    <label for="dilatorRange">Iris-Radialmuskel</label>
+    <div class="slider-wrapper">
+      <span class="slider-label">entspannt</span>
+      <input
+        type="range"
+        id="dilatorRange"
+        min="0"
+        max="1"
+        step="0.01"
+        value="0.5"
+      />
+      <span class="slider-label">angespannt</span>
+    </div>
+  </div>
+
+  <!-- Stress-color toggle -->
+  <div class="toggle-container">
+    <label>
+      <input type="checkbox" id="stressColorToggle">
+      Beanspruchung farblich hervorheben
+    </label>
+  </div>
+
+</div>
+
 
   <script src="script.js"></script>
 </body>
